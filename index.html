@@ -89,10 +89,17 @@ h2 { text-align: center; font-size: 30px; }
 }
 .card h3 { color: #174c80; }
 .symbol { font-size: 38px; }
-.project {
-  max-width: 650px;
-  margin: auto;
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
 }
+.project {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.project .btn { margin-top: auto; }
 .project-id {
   color: #64748b;
   font-size: 14px;
@@ -185,6 +192,8 @@ footer {
 <section id="projects">
   <h2>Engineering Project Portfolio</h2>
 
+  <h3>Embedded Systems</h3>
+  <div class="project-grid">
   <div class="card project">
     <div class="symbol">🔋</div>
 
@@ -215,6 +224,23 @@ footer {
        target="_blank" rel="noopener">
       View Project Details
     </a>
+  </div>
+  <div class="card project">
+    <div class="symbol">👆</div>
+    <p class="project-id">PROJECT ID: KTL-002</p>
+    <h3>Fingerprint Based Load Control System</h3>
+    <p>Arduino-based biometric load control prototype using an R307 fingerprint sensor, LCD and relay module.</p>
+    <ul>
+      <li>Fingerprint enrollment and identification</li>
+      <li>Biometric authentication</li>
+      <li>Relay-based load ON/OFF control</li>
+      <li>16x2 LCD status display</li>
+      <li>Serial monitor status messages</li>
+    </ul>
+    <p><strong>Version:</strong> 1.0.0<br>
+      <strong>Status:</strong> Development prototype; independent hardware validation pending</p>
+    <a class="btn" href="https://github.com/KameshTechLab/Fingerprint-Load-Control-Demo" target="_blank" rel="noopener">View Project Details</a>
+  </div>
   </div>
 </section>
 
