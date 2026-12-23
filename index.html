@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kamesh Tech Lab</title>
+
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #10243d;
+}
+header {
+  background: #10243d;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+  font-size: 22px;
+}
+.brand img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  display: inline-block;
+}
+nav a:hover { color: #ff9800; }
+.hero {
+  background: linear-gradient(135deg,#10243d,#174c80);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+.hero h1 {
+  font-size: clamp(32px,5vw,52px);
+  margin: 20px 0;
+}
+.tagline {
+  color: #ffb347;
+  letter-spacing: 2px;
+}
+.btn {
+  display: inline-block;
+  padding: 13px 24px;
+  background: #f58220;
+  color: #10243d;
+  font-weight: bold;
+  border-radius: 7px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+.btn:hover { background: #ffad55; }
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 20px;
+}
+h2 { text-align: center; font-size: 30px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border-top: 4px solid #f58220;
+  box-shadow: 0 5px 20px #0000000d;
+}
+.card h3 { color: #174c80; }
+.symbol { font-size: 38px; }
+.project {
+  max-width: 650px;
+  margin: auto;
+}
+.project-id {
+  color: #64748b;
+  font-size: 14px;
+}
+p, li { line-height: 1.7; }
+.center { text-align: center; }
+footer {
+  background: #10243d;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <img src="https://github.com/KameshTechLab.png"
+         alt="Kamesh Tech Lab Logo">
+    KAMESH TECH LAB
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="tagline">
+    ENGINEERING | TECHNOLOGY | INNOVATION
+  </div>
+
+  <h1>Learn Today. Build Tomorrow.</h1>
+
+  <p>
+    Engineering Projects, Embedded Systems,
+    IoT and Practical Technology Solutions
+  </p>
+
+  <a class="btn" href="#projects">Explore Projects</a>
+</div>
+
+<section>
+  <h2>Technical Domains</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div class="symbol">⚙️</div>
+      <h3>Embedded Systems</h3>
+      <p>Arduino, microcontrollers and sensor interfacing.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📡</div>
+      <h3>Internet of Things</h3>
+      <p>ESP8266, ESP32 and connected monitoring systems.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🧠</div>
+      <h3>Artificial Intelligence</h3>
+      <p>Machine learning and deep learning applications.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">💻</div>
+      <h3>Software Development</h3>
+      <p>Python, web applications and digital solutions.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">⚡</div>
+      <h3>Electronics</h3>
+      <p>Electronic circuits and practical prototypes.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎓</div>
+      <h3>Technical Training</h3>
+      <p>Engineering workshops and practical learning.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Engineering Project Portfolio</h2>
+
+  <div class="card project">
+    <div class="symbol">🔋</div>
+
+    <p class="project-id">PROJECT ID: KTL-001</p>
+
+    <h3>Smart Battery Monitoring and Alert System</h3>
+
+    <p>
+      Arduino-based battery voltage monitoring
+      with LCD display and Bluetooth communication.
+    </p>
+
+    <ul>
+      <li>Battery voltage monitoring</li>
+      <li>Estimated charge percentage</li>
+      <li>16x2 LCD display</li>
+      <li>Bluetooth serial communication</li>
+      <li>Low-battery buzzer alert</li>
+    </ul>
+
+    <p>
+      <strong>Version:</strong> 1.0.0<br>
+      <strong>Status:</strong> Development prototype
+    </p>
+
+    <a class="btn"
+       href="https://github.com/KameshTechLab/Battery-Monitoring-Demo"
+       target="_blank" rel="noopener">
+      View Project Details
+    </a>
+  </div>
+</section>
+
+<section id="about" class="center">
+  <h2>About Kamesh Tech Lab</h2>
+
+  <h3>G. Kameshwaran, B.E., M.Tech.</h3>
+
+  <p>
+    Engineering Project Developer |
+    Independent Developer | Technical Trainer
+  </p>
+
+  <p>
+    An independent engineering and technology
+    initiative focused on practical innovation,
+    technical education and project development.
+  </p>
+</section>
+
+<section id="contact" class="center">
+  <h2>Connect With Us</h2>
+
+  <p>Explore our engineering projects and development activities.</p>
+
+  <a class="btn"
+     href="https://github.com/KameshTechLab"
+     target="_blank" rel="noopener">
+    Visit GitHub Profile
+  </a>
+</section>
+
+<footer>
+  <strong>KAMESH TECH LAB</strong>
+  <p>Engineering | Technology | Innovation</p>
+  <p>Copyright &copy; 2026 Kamesh Tech Lab.</p>
+</footer>
+
+</body>
+</html>
